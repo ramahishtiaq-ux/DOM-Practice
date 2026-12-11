@@ -1,0 +1,33 @@
+
+body{
+    font-family: Arial;
+    background-color: lightpink;
+}
+.container{
+    width: 400px;
+    margin: 50px;
+    padding: 20px;
+    background-color: white;
+    text-align: center;
+    border-radius: 10px;
+}
+h1{
+    color: darkslateblue;
+}
+input {
+    padding: 10px;
+    margin: 10px;
+}
+button{
+    padding: 10px;
+    margin: 5px;
+    background-color: rgb(43, 133, 16);
+    color: antiquewhite;
+    border: none;
+    cursor: pointer;
+}
+li{
+    padding: 8px;
+    margin: 5px;
+    background-color: dimgrey;
+}
